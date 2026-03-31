@@ -1,0 +1,31 @@
+export const DEFAULTS = {
+  review: {
+    model: 'claude-sonnet-4-6',
+    specialists: 'security,performance,test-coverage,code-quality',
+    maxTurns: 15,
+    maxBudgetPerAgent: 1.0,
+    totalBudget: 5.0,
+    postComment: true,
+    postReview: false,
+  },
+  bugfix: {
+    model: 'claude-sonnet-4-6',
+    maxTurns: 30,
+    maxBudgetPerAgent: 3.0,
+    totalBudget: 15.0,
+    baseBranch: 'main',
+    branchPrefix: 'ai-fix/',
+    draft: true,
+    cleanupWorktrees: true,
+  },
+  test: {
+    model: 'claude-sonnet-4-6',
+    maxTurns: 20,
+    maxBudgetPerAgent: 2.0,
+    totalBudget: 10.0,
+    baseBranch: 'main',
+    branchPrefix: 'ai-test/',
+    draft: true,
+    runTests: true,
+  },
+} as const;
